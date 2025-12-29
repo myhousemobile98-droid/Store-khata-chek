@@ -1,0 +1,8 @@
+{
+  "name": "Store Khata Chek",
+  "description": "A modern digital ledger for managing shop and home accounts with video attachment support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
